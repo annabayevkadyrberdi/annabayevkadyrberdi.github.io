@@ -90,6 +90,29 @@ dialog{padding:24px}.address{font-size:14px}dialog h2{font-size:clamp(23px,6.9vw
 #proof{border-left:2px solid var(--blue);margin:18px auto 0;max-width:415px;padding-left:17px}
 #proof p{font-size:15px;margin-top:8px}
 @media(max-width:350px){.hint{gap:5px;font-size:12px}#why{padding-left:8px;margin-left:0}}
+
+#students{border-top:1px solid var(--rule);padding:36px 0 30px}
+#students h2{text-wrap:balance}
+.results{margin:24px 0 0}
+.result{display:grid;grid-template-columns:112px 1fr auto;align-items:center;gap:18px;padding:15px 0;font-size:17px}
+.result+.result{border-top:1px solid #e3e3df}
+.result dt{font-weight:550;letter-spacing:-.012em}
+.result dd{margin:0}
+.result .year{grid-area:1/1;white-space:nowrap}
+.result .prize{display:flex;align-items:center;gap:9px;color:#754905;font-size:15px;font-weight:600;white-space:nowrap}
+.prize:before{content:"";width:10px;height:10px;border:1px solid #bf8511;border-radius:50%;background:#ffcb54;box-shadow:inset 0 0 0 2px #ffe2a0}
+.result small{display:block;color:var(--muted);font-size:15px;font-weight:400;margin-top:3px}
+.result .abbr{color:var(--muted);font-size:.9em;font-weight:400}
+@media(max-width:900px){.result{grid-template-columns:90px 1fr auto;gap:14px;font-size:16px}}
+@media(max-width:760px){
+#students{padding:30px 0 17px}
+.results{margin-top:9px}
+.result{grid-template-columns:auto 1fr;gap:6px 12px;padding:17px 0}
+.result dt{grid-column:1/-1;grid-row:2;line-height:1.4;text-wrap:pretty}
+.result .prize{justify-self:end;font-size:14px;gap:7px}
+.result .year{font-size:12px}
+.result .prize:before{width:8px;height:8px}
+}
 </style>
 </head>
 <body>
@@ -109,7 +132,7 @@ dialog{padding:24px}.address{font-size:14px}dialog h2{font-size:clamp(23px,6.9vw
 <div class="brand">
 <svg viewBox="0 0 48 44" aria-hidden="true"><path d="M3 38 20 6l17 32Zm11 0 16-25 15 25Z" fill="none" stroke="#2848bf" stroke-width="3" stroke-linejoin="round"/><circle cx="20" cy="6" r="4" fill="#ffbf40"/></svg>
 Kadyrberdi Annabayev</div>
-<nav><a href="#awards">Awards</a><button class="line" data-contact>Contact <svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></button></nav>
+<nav><a href="#students">Student results</a><a href="#awards">My awards</a><button class="line" data-contact>Contact <svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></button></nav>
 </header>
 <main>
 <section class="hero" aria-labelledby="headline">
@@ -155,8 +178,18 @@ Kadyrberdi Annabayev</div>
 </div>
 </figure>
 </section>
+<section id="students" aria-labelledby="student-title">
+<h2 id="student-title">Selected student achievements</h2>
+<dl class="results">
+<div class="result"><dt>International Student Team Competition in Mathematics <span class="abbr">(ISTCiM)</span></dt><dd class="year">2026</dd><dd class="prize">Gold medal</dd></div>
+<div class="result"><dt>Bukhara International Mathematics Olympiad <span class="abbr">(BIMO)</span></dt><dd class="year">2026</dd><dd class="prize">Gold medal</dd></div>
+<div class="result"><dt>National Math Olympiad for University Students</dt><dd class="year">2026</dd><dd class="prize">First prize · 2 students</dd></div>
+<div class="result"><dt>Open Mathematical Olympiad for University Students <span class="abbr">(OMOUS)</span></dt><dd class="year">2025–2026</dd><dd class="prize">Gold medal</dd></div>
+<div class="result"><dt>RUDN International Mathematics Olympiad</dt><dd class="year">2025</dd><dd class="prize">Gold medal</dd></div>
+</dl>
+</section>
 <section id="awards" aria-labelledby="achievements">
-<h2 id="achievements">Competition awards</h2>
+<h2 id="achievements">My competition awards</h2>
 <ul>
 <li><svg class="medal" aria-hidden="true"><use href="#medal"/></svg><div><div class="year">2024</div><h3>Gold medal</h3><div class="event">International Mathematics Competition (IMC)</div></div></li>
 <li><svg class="medal" aria-hidden="true"><use href="#medal"/></svg><div><div class="year">2019</div><h3>Gold medal</h3><div class="event">International Zhautykov Olympiad</div></div></li>
